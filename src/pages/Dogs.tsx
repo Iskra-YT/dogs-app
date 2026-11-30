@@ -1,9 +1,14 @@
-import DogData from '../data/dogs.json'
+import DogData from "../data/dogs.json";
+import DogCard from "../components/DogCard";
 
 function Dogs() {
-    DogData.forEach((dog) => {
-        console.log(dog.name);
-    }
+  return (
+    <>
+      {DogData.map((dog) => (
+        <DogCard key={dog.id} {...dog} />
+      ))}
+    </>
+  );
 }
 
 export default Dogs;

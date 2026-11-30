@@ -10,3 +10,5 @@ function DogCard({id, name, weightKg, pricePLN, description}: Dog) {
         </div>
     )
 }
+
+export default DogCard;
