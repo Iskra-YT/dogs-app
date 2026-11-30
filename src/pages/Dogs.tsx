@@ -8,6 +8,7 @@ import DogData from "../data/dogs.json";
 import DogCard from "../components/DogCard";
 
 function Dogs() {
+  const [favorites, setFavorites] = useState<number[]>([]);
   const [searchParams, setSearchParams] = useSearchParams();
   const [searchQuery, setSearchQuery] = useState("");
   const [sortType, setSortType] = useState<SortType>(
@@ -25,6 +26,14 @@ function Dogs() {
 
     setSortType(sort);
     setFilterType(filter);
+  };
+
+  const toggleFavorite = (id: number) => {
+    setFavorites((prev) =>
+      prev.includes(id)
+        ? prev.filter((favoriteId) => favoriteId !== id)
+        : [...prev, id],
+    );
   };
 
   const filteredDogs = DogData.filter((dog) =>
@@ -91,11 +100,15 @@ function Dogs() {
           ))}
         </select>
       </div>
+      <p>Ulubione: {favorites.length}</p>
       <div>
         {filteredDogs.map((dog) => (
-          <div>
-            <DogCard key={dog.id} {...dog} />
-          </div>
+          <DogCard
+            key={dog.id}
+            {...dog}
+            isFavorite={favorites.includes(dog.id)}
+            onToggleFavorite={toggleFavorite}
+          />
         ))}
       </div>
     </>
