@@ -1,0 +1,142 @@
+[
+  {
+    "id": 1,
+    "name": "Labrador Retriever",
+    "weightKg": 30,
+    "pricePLN": 5000,
+    "description": "Przyjazny, łagodny i energiczny pies rodzinny, który chętnie współpracuje z człowiekiem."
+  },
+  {
+    "id": 2,
+    "name": "Golden Retriever",
+    "weightKg": 30,
+    "pricePLN": 6000,
+    "description": "Towarzyski i cierpliwy pies o łagodnym usposobieniu, często wykorzystywany jako pies asystujący."
+  },
+  {
+    "id": 3,
+    "name": "Owczarek niemiecki",
+    "weightKg": 32,
+    "pricePLN": 4500,
+    "description": "Inteligentny, lojalny i wszechstronny pies pracujący, wymagający ruchu oraz szkolenia."
+  },
+  {
+    "id": 4,
+    "name": "Bulldog francuski",
+    "weightKg": 12,
+    "pricePLN": 8000,
+    "description": "Niewielki, kontaktowy pies do towarzystwa o charakterystycznej, krępej budowie."
+  },
+  {
+    "id": 5,
+    "name": "Chihuahua",
+    "weightKg": 2,
+    "pricePLN": 5000,
+    "description": "Bardzo mały, czujny i przywiązany do opiekuna pies, który ma odważny charakter."
+  },
+  {
+    "id": 6,
+    "name": "Beagle",
+    "weightKg": 11,
+    "pricePLN": 4500,
+    "description": "Wesoły pies gończy o doskonałym węchu, potrzebujący aktywności i zajęć węchowych."
+  },
+  {
+    "id": 7,
+    "name": "Siberian Husky",
+    "weightKg": 23,
+    "pricePLN": 5000,
+    "description": "Wytrzymały i niezależny pies zaprzęgowy, który potrzebuje dużo ruchu."
+  },
+  {
+    "id": 8,
+    "name": "Yorkshire Terrier",
+    "weightKg": 3,
+    "pricePLN": 4500,
+    "description": "Mały, żywy i odważny terier o długiej sierści, silnie przywiązujący się do rodziny."
+  },
+  {
+    "id": 9,
+    "name": "Pudel średni",
+    "weightKg": 12,
+    "pricePLN": 6000,
+    "description": "Bystry, aktywny i łatwy do szkolenia pies o kręconej sierści."
+  },
+  {
+    "id": 10,
+    "name": "Rottweiler",
+    "weightKg": 45,
+    "pricePLN": 5000,
+    "description": "Silny i pewny siebie pies, który wymaga odpowiedzialnego prowadzenia i socjalizacji."
+  },
+  {
+    "id": 11,
+    "name": "Cocker Spaniel angielski",
+    "weightKg": 14,
+    "pricePLN": 5000,
+    "description": "Wesoły, czuły pies myśliwski o dużej potrzebie kontaktu i aktywności."
+  },
+  {
+    "id": 12,
+    "name": "Shih Tzu",
+    "weightKg": 6,
+    "pricePLN": 5500,
+    "description": "Pogodny pies do towarzystwa, zwykle dobrze odnajdujący się w mieszkaniu."
+  },
+  {
+    "id": 13,
+    "name": "Border Collie",
+    "weightKg": 18,
+    "pricePLN": 6000,
+    "description": "Bardzo inteligentny i energiczny pies pasterski, potrzebujący pracy umysłowej."
+  },
+  {
+    "id": 14,
+    "name": "Dog niemiecki",
+    "weightKg": 65,
+    "pricePLN": 7000,
+    "description": "Bardzo duży, zazwyczaj łagodny pies o spokojnym usposobieniu i imponującej sylwetce."
+  },
+  {
+    "id": 15,
+    "name": "Jamnik",
+    "weightKg": 8,
+    "pricePLN": 4000,
+    "description": "Odważny i uparty pies o wydłużonej sylwetce, pierwotnie hodowany do polowania."
+  },
+  {
+    "id": 16,
+    "name": "Bokser",
+    "weightKg": 28,
+    "pricePLN": 5000,
+    "description": "Żywiołowy, przyjazny i oddany pies, który lubi zabawę oraz aktywność."
+  },
+  {
+    "id": 17,
+    "name": "Akita inu",
+    "weightKg": 35,
+    "pricePLN": 7000,
+    "description": "Niezależny i wierny pies o dostojnym wyglądzie, zwykle powściągliwy wobec obcych."
+  },
+  {
+    "id": 18,
+    "name": "Maltańczyk",
+    "weightKg": 4,
+    "pricePLN": 6000,
+    "description": "Mały, łagodny pies do towarzystwa, znany z długiej, jasnej sierści."
+  },
+  {
+    "id": 19,
+    "name": "Samoyed",
+    "weightKg": 23,
+    "pricePLN": 8000,
+    "description": "Towarzyski i aktywny pies o gęstej, białej sierści, przystosowany do chłodnego klimatu."
+  },
+  {
+    "id": 20,
+    "name": "Shiba inu",
+    "weightKg": 9,
+    "pricePLN": 6500,
+    "description": "Czysty, czujny i niezależny pies w typie szpica, często o silnym charakterze."
+  }
+]
