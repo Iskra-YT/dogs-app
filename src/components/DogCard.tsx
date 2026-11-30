@@ -12,14 +12,19 @@ function DogCard({
 }: Dog & { isFavorite: boolean; onToggleFavorite: (id: number) => void }) {
   const navigate = useNavigate();
   return (
-    <div>
+    <div className="dog-card-wrapper">
       <div className="dog-card" onClick={() => navigate(`/dogs/${id}`)}>
         <h3>{name}</h3>
         <p>Weight: {weightKg} kg</p>
         <p>Price: {pricePLN} PLN</p>
         <p>{description}</p>
       </div>
-      <button type="button" onClick={() => onToggleFavorite(id)}>
+      <button
+        type="button"
+        className={`favorite-button${isFavorite ? " favorite-button--active" : ""}`}
+        aria-pressed={isFavorite}
+        onClick={() => onToggleFavorite(id)}
+      >
         {isFavorite
           ? "Remove from Favorites"
           : "Add to Favorites"}

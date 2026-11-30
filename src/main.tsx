@@ -5,6 +5,7 @@ import Home from "./pages/Home";
 import Dogs from "./pages/Dogs";
 import DogDetails from "./pages/DogDetails";
 import DogsLayout from "./DogsLayout";
+import "./index.css";
 
 createRoot(document.getElementById("root")!).render(
   <StrictMode>

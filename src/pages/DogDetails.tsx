@@ -6,16 +6,16 @@ function DogDetails() {
   const dog = DogData.find((dog) => dog.id === Number(id));
 
   if (!dog) {
-    return <div>404: Dog not found</div>;
+    return <div className="not-found">404: Dog not found</div>;
   }
 
   return (
-    <div>
+    <main className="dog-details">
       <h1>{dog.name}</h1>
       <p>Weight: {dog.weightKg} kg</p>
       <p>Price: {dog.pricePLN} PLN</p>
       <p>{dog.description}</p>
-    </div>
+    </main>
   );
 }
 

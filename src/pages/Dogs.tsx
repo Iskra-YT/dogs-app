@@ -61,7 +61,7 @@ function Dogs() {
 
   return (
     <>
-      <div>
+      <div className="toolbar">
         <input
           type="text"
           placeholder="Search for a dog..."
@@ -95,8 +95,8 @@ function Dogs() {
           ))}
         </select>
       </div>
-      <p>Ulubione: {favorites.length}</p>
-      <div>
+      <p className="favorites-count">Ulubione: {favorites.length}</p>
+      <div className="dog-grid">
         {filteredDogs.map((dog) => (
           <DogCard
             key={dog.id}
