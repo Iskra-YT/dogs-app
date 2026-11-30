@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { useSearchParams } from "react-router";
+import { useSearchParams, useOutletContext } from "react-router";
 import SortTypes, { type SortTypes as SortType } from "../types/SortTypes";
 import FilterTypes, {
   type FilterTypes as FilterType,
@@ -8,7 +8,10 @@ import DogData from "../data/dogs.json";
 import DogCard from "../components/DogCard";
 
 function Dogs() {
-  const [favorites, setFavorites] = useState<number[]>([]);
+  const { favorites, toggleFavorite } = useOutletContext<{
+    favorites: number[];
+    toggleFavorite: (id: number) => void;
+  }>();
   const [searchParams, setSearchParams] = useSearchParams();
   const [searchQuery, setSearchQuery] = useState("");
   const [sortType, setSortType] = useState<SortType>(
@@ -26,14 +29,6 @@ function Dogs() {
 
     setSortType(sort);
     setFilterType(filter);
-  };
-
-  const toggleFavorite = (id: number) => {
-    setFavorites((prev) =>
-      prev.includes(id)
-        ? prev.filter((favoriteId) => favoriteId !== id)
-        : [...prev, id],
-    );
   };
 
   const filteredDogs = DogData.filter((dog) =>
