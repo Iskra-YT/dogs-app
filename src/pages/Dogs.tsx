@@ -5,7 +5,6 @@ import FilterTypes, {
 } from "../types/FilterTypes";
 import DogData from "../data/dogs.json";
 import DogCard from "../components/DogCard";
-import { useNavigate } from "react-router";
 
 function Dogs() {
   const [searchQuery, setSearchQuery] = useState("");
